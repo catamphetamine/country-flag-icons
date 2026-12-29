@@ -1,11 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 85.333 512 341.333">
-<rect y="85.331" fill="#FFFFFF" width="512" height="341.337"/>
-<rect y="196.636" fill="#A2001D" width="512" height="118.728"/>
-<g>
-	<rect y="352.462" fill="#6DA544" width="512" height="74.207"/>
-	<rect y="85.331" fill="#6DA544" width="512" height="74.207"/>
-</g>
-<polygon fill="#FFDA44" points="256.742,218.003 266.172,247.024 296.69,247.024 272,264.963 281.431,293.986   256.742,276.049 232.053,293.986 241.484,264.963 216.794,247.024 247.312,247.024 "/>
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 513 342">
+	<rect y="0" fill="#FFFFFF" width="513" height="342"/>
+	<rect y="103" fill="#B40A2D" width="513" height="136"/>
+	<rect y="274" fill="#377E3F" width="513" height="68"/>
+	<rect y="0" fill="#377E3F" width="513" height="68"/>
+	<polygon fill="#ECC81D" points="256.5,108.4 272.1,156.2 322.4,156.2 281.7,185.8 297.2,233.6 256.5,204.1 215.8,233.6 231.3,185.8
+	190.6,156.2 240.9,156.2 "/>
 </svg>

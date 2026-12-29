@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 85.333 512 341.333">
-<rect y="85.337" fill="#FFFFFF" width="512" height="341.326"/>
-<rect y="322.783" fill="#496E2D" width="512" height="103.88"/>
-<rect y="85.337" fill="#000" width="512" height="104.515"/>
-<rect y="210.877" fill="#A2001D" width="512" height="89.656"/>
-<polygon fill="#0052B4" points="256,256.006 0,426.668 0,85.331 "/>
-<polygon fill="#FFDA44" points="73.178,209.188 94.009,238.255 128.093,227.425 106.886,256.22 127.716,285.289   93.777,274.018 72.569,302.812 72.803,267.05 38.863,255.777 72.946,244.947 "/>
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 513 342">
+	<rect fill="#FFFFFF" width="513" height="342"/>
+	<rect y="240" fill="#00924B" width="513" height="102"/>
+	<rect width="513" height="102"/>
+	<rect y="120" fill="#E22027" width="513" height="102"/>
+	<polygon fill="#00B7F2" points="220,170.7 0,341.3 0,0 "/>
+	<polygon fill="#FFDA44" points="90.5,117.5 101.6,151.4 137.3,151.4 108.4,172.5 119.4,206.5 90.5,185.5 61.6,206.5 72.6,172.5
+		43.7,151.4 79.4,151.4 "/>
 </svg>
