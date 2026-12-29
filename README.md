@@ -17,20 +17,21 @@ Vector country flag icons in `3:2` aspect ratio.
 
 ## Use
 
-The `.svg` files could be found in `/3x2/` subfolder of the `npm` package.
+The `.svg` files for the country flag icons can be found in the `/3x2/` subfolder of the `npm` package.
 
-If you're a javascript developer:
+If you know what's an `npm` package, and how to install it, then you can just install `country-flag-icons` package and then browse the `/3x2/` subfolder of it for the `.svg` files:
 
 ```
-npm install country-flag-icons --save
+npm install country-flag-icons
+
 cd ./node_modules/country-flag-icons/3x2
 ```
 
-If you are not a javascript developer, you could [download](https://unpkg.com/country-flag-icons/3x2/flags.zip) a `.zip` archive with all flags, or [browse](https://unpkg.com/country-flag-icons/3x2/) the `/3x2/` subfolder online for individual `.svg` files.
+If you don't know what's an `npm` package, then you could just [download](https://unpkg.com/country-flag-icons/3x2/flags.zip) a `.zip` archive with all the flags. Or you could browse the `/3x2/` subfolder of the `npm` package [online](https://unpkg.com/country-flag-icons/3x2/) and download individual `.svg` files from it.
 
-Those're the only valid options to get the `.svg` files. Don't download the `.svg` files from any other source. For example, don't download them from the [github repository](https://github.com/catamphetamine/country-flag-icons/) or the [gitlab repository](https://gitlab.com/catamphetamine/country-flag-icons/) because the `.svg` files are not "minified" there.
+These ways are the only valid options to get the `.svg` files of the country flag icons, and you shouldn't attempt to get them any other way. For example, don't just download them from the [github repository](https://github.com/catamphetamine/country-flag-icons/) or the [gitlab repository](https://gitlab.com/catamphetamine/country-flag-icons/) because the `.svg` files there are not "minified".
 
-After obtaining the `.svg` files, you could include them in your apps or in your design mock-ups, etc. For web usage, if you'd prefer to not go through the hassle of hosting the `.svg` files yourself, consider using the [github mirror](https://purecatamphetamine.github.io/country-flag-icons/3x2/) or the [gitlab mirror](https://catamphetamine.gitlab.io/country-flag-icons/3x2/).
+After obtaining the `.svg` files, you could include them in your apps or in your design mock-ups, etc. For web usage, if you'd prefer to not go through the hassle of hosting the `.svg` files yourself, there's a [github mirror](https://purecatamphetamine.github.io/country-flag-icons/3x2/) and a [gitlab mirror](https://catamphetamine.gitlab.io/country-flag-icons/3x2/).
 
 ## API
 
