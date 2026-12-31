@@ -3276,7 +3276,7 @@
     "website:copy-flags:1x1": "copyfiles --flat 1x1/*.svg website/1x1",
     "copy-es6-countries": "copyfiles --flat source/countries.json modules",
     "copy-commonjs-countries": "copyfiles --flat source/countries.json commonjs",
-    "clean-for-build": "rimraf ./commonjs/**/* ./modules/**/*",
+    "clean-for-build": "rimraf ./commonjs/**/* ./modules/**/* ./flags/1x1 ./1x1 ./3x2 ./string \"./react/1x1/*/\" \"./react/3x2/*/\"",
     "build-commonjs": "npm-run-all build-commonjs-modules build-commonjs-package.json",
     "build-commonjs-package.json": "node scripts/create-commonjs-package-json.js",
     "build-commonjs-modules": "cross-env BABEL_ENV=commonjs babel ./source --out-dir ./commonjs --source-maps --ignore *.test.js",
