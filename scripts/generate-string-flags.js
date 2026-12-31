@@ -34,6 +34,25 @@ import COUNTRY_CODES from '../source/countries.json' with { type: 'json' }
     COUNTRY_CODES.map(countryCode => `export const ${getVariableNameForCountryCode(countryCode)}: string`).join('\n')
   )
 
+  fs.outputFileSync(
+    path.join(outputDirectory, 'package.json'),
+    JSON.stringify({
+      private: true,
+      name: `country-flag-icons/string/${size}`,
+      main: 'index.cjs',
+      module: 'index.js',
+      type: 'module',
+      exports: {
+        '.': {
+          types: './index.d.ts',
+          import: './index.js',
+          require: './index.cjs'
+        }
+      },
+      sideEffects: false
+    }, null, 2) + '\n'
+  )
+
   addFlagExports(COUNTRY_CODES, size)
 })
 
